@@ -1,0 +1,30 @@
+CB 5.CHARACTER EQUAL OR NOT
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter character 1:");
+         char ch1=sc.next().charAt(0);
+
+         System.out.println("Enter character 2:");
+         char ch2=sc.next().charAt(0);
+        
+        if(ch1 == ch2 ){
+            System.out.println("Both character are equal");
+        }
+        else {
+            System.out.println("Both character are not equal");
+        }
+
+        
+    }
+}
+
+OUTPUT:
+
+Enter character 1:
+e
+Enter character 2:
+e
+Both character are equal
